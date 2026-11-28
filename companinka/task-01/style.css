@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background-color: #090b1a;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+}
+
+.stats-card {
+  display: flex;
+  max-width: 1110px;
+  width: 100%;
+  background-color: #1b1937;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.stats-copy {
+  flex: 0 0 51.4%;
+  padding: 72px;
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-copy h1 {
+  font-size: 36px;
+  line-height: 1.22;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.stats-copy h1 span {
+  color: #ab5cdb;
+}
+
+.stats-description {
+  font-size: 15px;
+  line-height: 1.67;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 72px;
+}
+
+.statslist {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin-top: auto;
+}
+
+.statslist li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.statvalue {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.statlabel {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.stats-media {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  background-color: #aa5cdb;
+}
+
+.stats-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+  opacity: 0.75;
+}
